@@ -1,0 +1,11 @@
+[ {
+  "tickerSymbol" : "TCS",
+  "stockName" : "TCS",
+  "quotePrice" : 1200.0,
+  "openPrice" : 1300.0,
+  "closePrice" : 200.0,
+  "volume" : 1200,
+  "bid" : 990.0,
+  "ask" : 600.0,
+  "exchange" : "NYSE"
+} ]

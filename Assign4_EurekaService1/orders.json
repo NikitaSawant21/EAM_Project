@@ -1,0 +1,67 @@
+[ {
+  "id" : "23ccb402-fa59-4152-a9dd-d32372ca51ac",
+  "stockName" : "Apple Inc.",
+  "tickerSymbol" : "AAPL",
+  "quotePrice" : 189.75,
+  "previousClosePrice" : 188.50,
+  "openPrice" : 189.00,
+  "bid" : 189.60,
+  "ask" : 190.00,
+  "volume" : 1200,
+  "status" : "PLACED"
+}, {
+  "id" : "2bc693c5-69fb-4cf8-b186-c1f96f089b7e",
+  "stockName" : "TCS",
+  "tickerSymbol" : "TCS",
+  "quotePrice" : 1200,
+  "previousClosePrice" : 200,
+  "openPrice" : 12,
+  "bid" : 2,
+  "ask" : 21,
+  "volume" : 200,
+  "status" : "PLACED"
+}, {
+  "id" : "a2e12e57-b057-42c7-aa83-e1eaf6c37f52",
+  "stockName" : "GE",
+  "tickerSymbol" : "GE",
+  "quotePrice" : 60,
+  "previousClosePrice" : 59,
+  "openPrice" : 61,
+  "bid" : 60.1,
+  "ask" : 60.2,
+  "volume" : 100,
+  "status" : "PLACED"
+}, {
+  "id" : "05b88ae3-d525-4a65-8def-cd68d97d75d6",
+  "stockName" : "Nvda",
+  "tickerSymbol" : "Nvda",
+  "quotePrice" : 304,
+  "previousClosePrice" : 357,
+  "openPrice" : 376,
+  "bid" : 376.8,
+  "ask" : 377.9,
+  "volume" : 100,
+  "status" : "PLACED"
+}, {
+  "id" : "bd739627-e5f8-4397-8f6f-713ae03727e2",
+  "stockName" : "TCS",
+  "tickerSymbol" : "TCS",
+  "quotePrice" : 2000,
+  "previousClosePrice" : 1900,
+  "openPrice" : 2100,
+  "bid" : 123,
+  "ask" : 1332,
+  "volume" : 4,
+  "status" : "PLACED"
+}, {
+  "id" : "6130929a-04dc-4cf5-9dae-211029e00b39",
+  "stockName" : "TCS",
+  "tickerSymbol" : "TCS",
+  "quotePrice" : 1200,
+  "previousClosePrice" : 1200,
+  "openPrice" : 1300,
+  "bid" : 1230,
+  "ask" : 1220,
+  "volume" : 134,
+  "status" : "PLACED"
+} ]

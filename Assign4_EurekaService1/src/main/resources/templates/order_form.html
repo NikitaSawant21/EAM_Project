@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Place Stock Order</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 30px; background: #f4f8fc; }
+        h2 { color: #003366; }
+        form, table { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+        input { margin: 5px 0; padding: 6px; width: 200px; }
+        button { background: #004a99; color: white; border: none; padding: 8px 14px; border-radius: 5px; cursor: pointer; }
+        button:hover { background: #0066cc; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
+        th { background: #e8f0ff; }
+    </style>
+</head>
+<body>
+    <h2>Place New Stock Order</h2>
+
+    <form th:action="@{/placeOrder}" th:object="${order}" method="post">
+        <label>Stock Name:</label><br>
+        <input type="text" th:field="*{stockName}" required><br>
+
+        <label>Ticker Symbol:</label><br>
+        <input type="text" th:field="*{tickerSymbol}" required><br>
+
+        <label>Quote Price:</label><br>
+        <input type="number" step="0.01" th:field="*{quotePrice}" required><br>
+
+        <label>Previous Close Price:</label><br>
+        <input type="number" step="0.01" th:field="*{previousClosePrice}"><br>
+
+        <label>Open Price:</label><br>
+        <input type="number" step="0.01" th:field="*{openPrice}"><br>
+
+        <label>Bid:</label><br>
+        <input type="number" step="0.01" th:field="*{bid}"><br>
+
+        <label>Ask:</label><br>
+        <input type="number" step="0.01" th:field="*{ask}"><br>
+
+        <label>Volume:</label><br>
+        <input type="number" th:field="*{volume}" required><br><br>
+
+        <button type="submit">Place Order</button>
+    </form>
+
+    <h2>All Orders</h2>
+    <table>
+        <tr>
+            <th>Stock Name</th>
+            <th>Ticker</th>
+            <th>Quote</th>
+            <th>Volume</th>
+            <th>Status</th>
+        </tr>
+        <tr th:each="o : ${orders}">
+            <td th:text="${o.stockName}"></td>
+            <td th:text="${o.tickerSymbol}"></td>
+            <td th:text="${o.quotePrice}"></td>
+            <td th:text="${o.volume}"></td>
+            <td th:text="${o.status}"></td>
+        </tr>
+    </table>
+</body>
+</html>
